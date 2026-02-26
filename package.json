@@ -1,0 +1,23 @@
+{
+  "name": "everystate-goto-path",
+  "displayName": "EveryState Go To Path",
+  "description": "Ctrl+Click on {store.path} interpolations in EveryState component files to jump to their definition in store.js, intents.js, components.js, or policies.js",
+  "version": "0.1.0",
+  "publisher": "ajdin-imsirovic",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/imsirovicajdin/everystate-goto-path"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": ["Other", "Programming Languages"],
+  "keywords": ["everystate", "state management", "go to definition"],
+  "activationEvents": [
+    "onLanguage:javascript",
+    "onLanguage:typescript"
+  ],
+  "main": "./extension.js",
+  "contributes": {}
+}
