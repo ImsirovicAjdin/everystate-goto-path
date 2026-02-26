@@ -7,7 +7,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/imsirovicajdin/everystate-goto-path"
+    "url": "https://github.com/ImsirovicAjdin/everystate-goto-path"
   },
   "engines": {
     "vscode": "^1.75.0"
